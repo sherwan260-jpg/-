@@ -1,0 +1,6 @@
+{
+  "name": "براعم تيوب",
+  "description": "تطبيق يوتيوب آمن للأطفال مع أدوات تحكم أبوية صارمة وتصفية محتوى تعليمي وترفيهي ومنع الإعلانات تماماً.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
